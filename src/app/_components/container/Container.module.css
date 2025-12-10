@@ -1,0 +1,50 @@
+.container {
+  min-width: 80vw;
+  max-width: 1920px;
+  min-height: 50vh;
+  background-color: var(--color-translucid-black);
+  backdrop-filter: blur(1px);
+  position: relative;
+  border-top: 32px solid rgba(0, 0, 0, 0.441);
+  border-radius: 4px;
+}
+
+.container::before,
+.container::after {
+  content: ' ';
+  position: absolute;
+  height: 10px;
+  width: 10px;
+  top: -21px;
+  border-radius: 50%;
+}
+
+.container::before {
+  right: 48px;
+  background-color: green;
+}
+
+.container::after {
+  right: 16px;
+  background-color: darkred;
+}
+
+.title {
+  text-transform: uppercase;
+  font-weight: 800;
+  color: white;
+  position: absolute;
+  top: -28px;
+  left: 16px;
+  font-size: 1.5rem;
+}
+
+.content {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  overflow: hidden;
+  padding: 16px;
+}

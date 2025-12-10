@@ -1,0 +1,14 @@
+.header {
+  padding: 8px;
+  backdrop-filter: blur(1px);
+  background-color: var(--color-translucid-black);
+  height: 42px;
+  display: flex;
+  align-items: center;
+}
+
+.navItems {
+  display: flex;
+  gap: 16px;
+  list-style: none;
+}

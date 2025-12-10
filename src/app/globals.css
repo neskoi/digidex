@@ -1,13 +1,66 @@
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  /* BREAK POINTS */
+  --break-point-xs: 480px;
+  --break-point-sm: 768px;
+  --break-point-md: 1024px;
+  --break-point-lg: 1200px;
+
+  /* COLORS */
+  --color-primary-light: #FFBE33;
+  --color-primary-main: #F5A700;
+
+  --color-secondary-light: #5a95cd;
+  --color-secondary-mid-tone: #396492;
+  --color-secondary-main: #083D77;
+
+  --color-error-light: #a52c2c;
+  --color-error-main: #84130B;
+
+  --color-success-light: #078865;
+  --color-success-main: #033A2B;
+
+  --color-common-white: #fcfefc;
+  --color-common-black: #04151F;
+  --color-common-gray: #7E8287;
+  --color-background-main: #0F1841;
+  --color-background-dark: #080C21;
+
+  --color-gray-200: #c6c9cd;
+  --color-gray-400: var(--color-common-gray);
+  --color-gray-700: #36444b;
+  
+  --color-translucid-black: rgba(0, 0, 0, .5);
+
+  --color-focus-main: white;
+
+  --color-font: var(--color-common-white);
+  --color-placeholder: var(--color-common-gray);
+  --border-radius-sm: 4px;
+  --border-radius-md: 8px;
+
+  /* TYPOGRAPHY */
+  --font-weight-regular: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+
+  --font-size-xs: .75rem;
+  --font-size-sm: .875rem;
+  --font-size-md: 1rem;
+
+  --transition-standard: .25s ease-in-out;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+* {
+  padding: 0;
+  margin: 0;
+  font-family: var(--font-orbitron);
+  letter-spacing: 2px;
+  box-sizing: border-box;
+  scrollbar-width: none;
+}
+
+::-webkit-scrollbar {
+  display: none;
 }
 
 html,
@@ -17,17 +70,11 @@ body {
 }
 
 body {
-  color: var(--foreground);
-  background: var(--background);
-  font-family: Arial, Helvetica, sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
-}
-
-* {
-  box-sizing: border-box;
-  padding: 0;
-  margin: 0;
+  color: var(--color-font);
+  background-color: var(--color-secondary-main);
+  background-image: linear-gradient(var(--color-secondary-light) 1px, transparent 1px), linear-gradient(to right, var(--color-secondary-light) 1px, var(--color-secondary-main) 1px);
+  background-size: 20px 20px;
+  animation: infinite alternate 800s movingBkg forwards;
 }
 
 a {
@@ -38,5 +85,15 @@ a {
 @media (prefers-color-scheme: dark) {
   html {
     color-scheme: dark;
+  }
+}
+
+@keyframes movingBkg {
+  from {
+    background-position: 0% 0%;
+  }
+
+  to {
+    background-position: 1000% 1000%;
   }
 }
