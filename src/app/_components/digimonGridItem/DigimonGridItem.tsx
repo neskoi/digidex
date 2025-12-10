@@ -10,7 +10,7 @@ interface DigimonGridItemProps {
 
 export const DigimonGridItem = ({ imageSrc, name, id }: DigimonGridItemProps) => {
   return (
-    <Link href={`/digimon/${id}`}>
+    <Link href={`/${id}/digimon`}>
       <div className={styles.card}>
         <Image
           alt='digimon image'
