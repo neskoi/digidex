@@ -1,5 +1,5 @@
 .card {
-  height: 176px;
+  height: 132px;
   width: 160px;
   background-color: var(--color-secondary-main);
   border-radius: 32px 0 32px 0;
@@ -28,16 +28,4 @@
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
-}
-
-.level {
-  position: absolute;
-  top: 136px;
-  left: 32px;
-}
-
-.attribute {
-  position: absolute;
-  top: 136px;
-  right: 32px;
 }
