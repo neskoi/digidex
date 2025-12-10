@@ -36,9 +36,9 @@ export default async function DigimonPage({ params }: DigimonProps) {
         </div>
         <div className={styles.group}>
           <div className={styles.data}>
-            <p><b>Level:</b> {digimon.levels[0].level}</p>
-            <p><b>Attribute:</b> {digimon.attributes[0].attribute}</p>
-            <p><b>Fields:</b> {digimon.fields.map((field, index) => <span key={index}>{field.field}{index !== digimon.fields.length - 1 ? ', ' : '.'}</span>)}</p>
+            <p><b>Level:</b> {digimon.levels[0]?.level}</p>
+            <p><b>Attribute:</b> {digimon.attributes[0]?.attribute}</p>
+            <p><b>Fields:</b> {digimon.fields?.map((field, index) => <span key={index}>{field.field}{index !== digimon.fields.length - 1 ? ', ' : '.'}</span>)}</p>
           </div>
           <div >
             <p><b>Skills:</b></p>
