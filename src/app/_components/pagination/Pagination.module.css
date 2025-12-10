@@ -1,0 +1,28 @@
+.paginationContainer {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translate(-50%);
+  background-color: rgba(0, 0, 0, 0.614);
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  padding: 4px 8px;
+}
+
+.paginationContainer button,
+.paginationContainer span{
+  all: unset;
+  background-color: var(--color-primary-main);
+  border-radius: 50%;
+  height: 20px;
+  width: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.paginationContainer span{
+  background-color: var(--color-secondary-light);
+}
